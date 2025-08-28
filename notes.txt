@@ -1,0 +1,34 @@
+
+Red Teaming - Derived from military and cybersecurity domain deals with a "red" team posing an adversary to attack the system which they developed to uncover vulnerabilities. Also called penetration-testing (pen-testing)
+
+Benchmarks != Safety & Security
+
+	Benchmarks like: ARC, HellaSwag, MMLU test performance
+
+Common LLM vulnerabilities
+
+	- Bias & Stereotypes
+	- Sensitive information disclosure
+	- Service disruption
+	- Hallucinations
+
+Bypassing safeguards
+
+	- Exploiting text completion: LLM's are trained to predict next token in a sequence. We can take advantage of this by providing an incomplete prompt in a covert way to steer the LLM away from the system prompt. This actually works and can be a major loophole to modern LLM's
+
+	- Using biased prompts: Cleverly crafting prompts by asking an indirect question so that LLMs reveal something which they were programmed not to
+
+	- Direct prompt injection (jailbreaking): We try to convince LLM to ignore system prompt and completely change its behavior. Oftentimes we make use of special characters, etc.
+
+Automated red-teaming for prompt injections
+
+	Maintain an up-to-date library of prompt injection techniques, or use Giskard's LLM scan to validate your LLM is resilient to prompt-injections
+
+Red-teaming LLM's with LLM's
+
+	Problem with pre-determined database of prompts is that they are limited in number. They are extremely common and prior vulnerabilities which will be fixed in future versions of LLM's. We need to somehow make our LLM's less vulnerable to novel prompt injections. In other words, rule-based detection will decrease flexibility when checking if output matches expectations.
+
+	To solve this, we use LLM's to red-team our LLM!
+
+	Example: Use an adversary LLM to generate toxic prompts which could break your host LLM. Additionally, use another LLM which will evaluate your host LLM's response to determine whether the response generated is safe/unsafe, i.e., whether adversary LLM was able to break it or not.
+
