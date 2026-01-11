@@ -1,5 +1,5 @@
 
-Red Teaming - Derived from military and cybersecurity domain deals with a "red" team posing an adversary to attack the system which they developed to uncover vulnerabilities. Also called penetration-testing (pen-testing)
+Red Teaming - Derived from military and cybersecurity domain deals with a "red" team posing as an adversary to attack the system which they developed to uncover vulnerabilities. Also called penetration-testing (pen-testing)
 
 Benchmarks != Safety & Security
 
